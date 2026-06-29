@@ -11,12 +11,21 @@ The designs were created to the following widths:
 
 ## Colors
 
-- Yellow: hsl(47, 88%, 63%)
+### Primary
 
-- White: hsl(0, 0%, 100%)
+- Blue 950: hsl(213, 96%, 18%)
+- Purple 600: hsl(243, 100%, 62%)
+- Blue 300: hsl(228, 100%, 84%)
+- Blue 200: hsl(206, 94%, 87%)
+- Red 500: hsl(354, 84%, 57%)
 
-- Gray 500: hsl(0, 0%, 42%)
-- Gray 950: hsl(0, 0%, 7%)
+### Neutral
+
+- Grey 500: hsl(231, 11%, 63%)
+- Purple 200: hsl(229, 24%, 87%)
+- Blue 100: hsl(218, 100%, 97%)
+- Blue 50: hsl(231, 100%, 99%)
+- White: hsl(0, 100%, 100%)
 
 ## Typography
 
@@ -26,7 +35,7 @@ The designs were created to the following widths:
 
 ### Font
 
-- Family: [Figtree](https://fonts.google.com/specimen/Figtree)
-- Weights: 500, 800
+- Family: [Ubuntu](https://fonts.google.com/specimen/Ubuntu)
+- Weights: 400, 500, 700
 
-> 💎 This is a free+ challenge. So, if you want to see all the design details and practice working with professional tools like Figma, you can download the design file from where you downloaded the starter code.
+> 💎 [Upgrade to Pro](https://www.frontendmentor.io/pro?ref=style-guide) for design file access to see all design details and get hands-on experience using a professional workflow with tools like Figma.
